@@ -107,7 +107,7 @@ export default function App() {
         <Routes>
           {/* Home */}
           <Route
-            path="/API-IMDB/"
+            path="/"
             element={
               <>
                 <Celebrities />
